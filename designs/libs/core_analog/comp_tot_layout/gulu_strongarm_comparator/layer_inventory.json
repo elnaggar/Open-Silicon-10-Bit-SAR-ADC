@@ -1,0 +1,398 @@
+{
+  "gds_file": "layout/comp_tot_revision_candidate.gds",
+  "sha256": "486fd1709271b879a251b0da7eb72204b339e1c3625fbcda01b59326218490bb",
+  "cell_name": "comp_tot_revision_candidate",
+  "physical_unit_m": 1e-09,
+  "logical_unit": 0.001,
+  "bbox_um": [
+    -14.3,
+    -11.3,
+    14.3,
+    11.1
+  ],
+  "width_um": 28.6,
+  "height_um": 22.4,
+  "boundary_count": 1787,
+  "text_count": 31,
+  "drawn_layers": [
+    {
+      "layer": 21,
+      "datatype": 0,
+      "name": "Nwell",
+      "boundary_count": 5
+    },
+    {
+      "layer": 22,
+      "datatype": 0,
+      "name": "COMP / active",
+      "boundary_count": 52
+    },
+    {
+      "layer": 30,
+      "datatype": 0,
+      "name": "Poly2",
+      "boundary_count": 76
+    },
+    {
+      "layer": 31,
+      "datatype": 0,
+      "name": "Pplus",
+      "boundary_count": 28
+    },
+    {
+      "layer": 32,
+      "datatype": 0,
+      "name": "Nplus",
+      "boundary_count": 24
+    },
+    {
+      "layer": 33,
+      "datatype": 0,
+      "name": "Contact",
+      "boundary_count": 292
+    },
+    {
+      "layer": 34,
+      "datatype": 0,
+      "name": "Metal1",
+      "boundary_count": 210
+    },
+    {
+      "layer": 35,
+      "datatype": 0,
+      "name": "Via1",
+      "boundary_count": 96
+    },
+    {
+      "layer": 36,
+      "datatype": 0,
+      "name": "Metal2",
+      "boundary_count": 576
+    },
+    {
+      "layer": 38,
+      "datatype": 0,
+      "name": "Via2",
+      "boundary_count": 56
+    },
+    {
+      "layer": 40,
+      "datatype": 0,
+      "name": "Via3",
+      "boundary_count": 12
+    },
+    {
+      "layer": 42,
+      "datatype": 0,
+      "name": "Metal3",
+      "boundary_count": 264
+    },
+    {
+      "layer": 46,
+      "datatype": 0,
+      "name": "Metal4",
+      "boundary_count": 96
+    }
+  ],
+  "text_layers": [
+    {
+      "layer": 36,
+      "texttype": 10,
+      "count": 5
+    },
+    {
+      "layer": 42,
+      "texttype": 10,
+      "count": 2
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "count": 24
+    }
+  ],
+  "ports": [
+    {
+      "layer": 36,
+      "texttype": 10,
+      "text": "Q",
+      "xy_um": [
+        -4.8,
+        -4.8
+      ]
+    },
+    {
+      "layer": 36,
+      "texttype": 10,
+      "text": "Qb",
+      "xy_um": [
+        -7.2,
+        -5.6000000000000005
+      ]
+    },
+    {
+      "layer": 36,
+      "texttype": 10,
+      "text": "vinp",
+      "xy_um": [
+        -1.6,
+        -0.8
+      ]
+    },
+    {
+      "layer": 36,
+      "texttype": 10,
+      "text": "vinn",
+      "xy_um": [
+        1.6,
+        -0.8
+      ]
+    },
+    {
+      "layer": 36,
+      "texttype": 10,
+      "text": "vss",
+      "xy_um": [
+        0.0,
+        -5.6000000000000005
+      ]
+    },
+    {
+      "layer": 42,
+      "texttype": 10,
+      "text": "clk",
+      "xy_um": [
+        0.0,
+        10.4
+      ]
+    },
+    {
+      "layer": 42,
+      "texttype": 10,
+      "text": "vdd",
+      "xy_um": [
+        0.0,
+        7.2
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM1",
+      "xy_um": [
+        -4.24,
+        -1.7
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM2",
+      "xy_um": [
+        0.56,
+        -1.7
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM3",
+      "xy_um": [
+        -2.64,
+        1.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM4",
+      "xy_um": [
+        0.56,
+        1.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM9/x1_XM5/x1_XM8",
+      "xy_um": [
+        -9.040000000000001,
+        5.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM11/x1_XM6/x1_XM10",
+      "xy_um": [
+        0.56,
+        5.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_XM7",
+      "xy_um": [
+        -1.84,
+        -7.3
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x3_XM1/x4_XM1",
+      "xy_um": [
+        -9.84,
+        -1.7
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x3_XM2/x4_XM2",
+      "xy_um": [
+        -9.84,
+        1.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x7_XM1/x2_XM1",
+      "xy_um": [
+        4.5600000000000005,
+        -1.7
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x7_XM2/x2_XM2",
+      "xy_um": [
+        4.5600000000000005,
+        1.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x5_XM1/x5_XM2",
+      "xy_um": [
+        -8.24,
+        -6.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x5_XM5/x5_XM6",
+      "xy_um": [
+        4.5600000000000005,
+        -6.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x5_XM3/x5_XM4",
+      "xy_um": [
+        -8.24,
+        -10.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x5_XM7/x5_XM8",
+      "xy_um": [
+        4.5600000000000005,
+        -10.5
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "raw_voutp",
+      "xy_um": [
+        -0.8,
+        3.2
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "raw_voutn",
+      "xy_um": [
+        -1.6,
+        2.4
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_P",
+      "xy_um": [
+        -0.8,
+        0.0
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_Q",
+      "xy_um": [
+        0.8,
+        0.0
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "net2",
+      "xy_um": [
+        -4.8,
+        0.0
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "net1",
+      "xy_um": [
+        4.8,
+        0.0
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "buf_voutp",
+      "xy_um": [
+        -8.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "buf_voutn",
+      "xy_um": [
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 200,
+      "texttype": 0,
+      "text": "x1_tail",
+      "xy_um": [
+        -2.4,
+        0.0
+      ]
+    }
+  ],
+  "caveat": "200/0 is non-PDK engineering text, not a fabrication mask or a pin. No layers were removed."
+}

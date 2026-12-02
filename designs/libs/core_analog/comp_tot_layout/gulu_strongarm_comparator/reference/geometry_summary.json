@@ -1,0 +1,14 @@
+{
+  "bbox_um": [
+    -14.3,
+    -11.3,
+    14.3,
+    11.1
+  ],
+  "logical_devices": 27,
+  "physical_fingers": 38,
+  "device_groups": 15,
+  "supply_route_width_um": 0.48,
+  "signal_route_width_um": 0.32,
+  "guard_ring": true
+}

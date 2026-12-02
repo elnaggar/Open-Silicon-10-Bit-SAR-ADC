@@ -1,0 +1,635 @@
+{
+  "physical": {
+    "power": {
+      "geometry": {
+        "process_geometry_identical": true,
+        "old_gds_sha256": "89c4d79a6952989427e0744ec17329e2d2f0f204ca22e3c86aa4b381c1bb70e9",
+        "new_gds_sha256": "98e52fb3928aafb5584023cb0c879dd6ef70edacbfd1d74ba3f3bada187e63fe",
+        "removed_labels": [
+          [
+            "vdd",
+            36,
+            10,
+            -2400,
+            7200
+          ]
+        ],
+        "added_labels": [
+          [
+            "vdd",
+            42,
+            10,
+            0,
+            7200
+          ]
+        ],
+        "grid_reference_identical": true
+      },
+      "drc_zero": true,
+      "lvs_unique": true,
+      "rc": {
+        "nominal": {
+          "mos": 38,
+          "resistors": 308,
+          "rc_net_count": 18,
+          "connectivity_lvs": true
+        },
+        "hrhc": {
+          "mos": 38,
+          "resistors": 308,
+          "rc_net_count": 18,
+          "connectivity_lvs": true
+        }
+      }
+    },
+    "power_clock": {
+      "geometry": {
+        "process_geometry_identical": true,
+        "old_gds_sha256": "89c4d79a6952989427e0744ec17329e2d2f0f204ca22e3c86aa4b381c1bb70e9",
+        "new_gds_sha256": "486fd1709271b879a251b0da7eb72204b339e1c3625fbcda01b59326218490bb",
+        "removed_labels": [
+          [
+            "clk",
+            36,
+            10,
+            -1600,
+            6400
+          ],
+          [
+            "vdd",
+            36,
+            10,
+            -2400,
+            7200
+          ]
+        ],
+        "added_labels": [
+          [
+            "clk",
+            42,
+            10,
+            0,
+            10400
+          ],
+          [
+            "vdd",
+            42,
+            10,
+            0,
+            7200
+          ]
+        ],
+        "grid_reference_identical": true
+      },
+      "drc_zero": true,
+      "lvs_unique": true,
+      "rc": {
+        "nominal": {
+          "mos": 38,
+          "resistors": 308,
+          "rc_net_count": 18,
+          "connectivity_lvs": true
+        },
+        "hrhc": {
+          "mos": 38,
+          "resistors": 308,
+          "rc_net_count": 18,
+          "connectivity_lvs": true
+        }
+      }
+    }
+  },
+  "critical": {
+    "dense": {
+      "tests": 30,
+      "correct_second": 27,
+      "correct_third": 27,
+      "precondition_bad": 0,
+      "failures": [
+        {
+          "edge_ns": 1.0,
+          "history": -1,
+          "input_mV": 1.5
+        },
+        {
+          "edge_ns": 1.0,
+          "history": 0,
+          "input_mV": 1.5
+        },
+        {
+          "edge_ns": 1.0,
+          "history": 1,
+          "input_mV": 1.5
+        }
+      ]
+    },
+    "power": {
+      "tests": 30,
+      "correct_second": 21,
+      "correct_third": 21,
+      "precondition_bad": 0,
+      "failures": [
+        {
+          "edge_ns": 0.1,
+          "history": -1,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.1,
+          "history": 0,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.1,
+          "history": 1,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.2,
+          "history": -1,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.2,
+          "history": 0,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.2,
+          "history": 1,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.5,
+          "history": -1,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.5,
+          "history": 0,
+          "input_mV": -1.5
+        },
+        {
+          "edge_ns": 0.5,
+          "history": 1,
+          "input_mV": -1.5
+        }
+      ]
+    },
+    "power_clock": {
+      "tests": 30,
+      "correct_second": 30,
+      "correct_third": 30,
+      "precondition_bad": 0,
+      "failures": []
+    }
+  },
+  "numerical": {
+    "dense": {
+      "tests": 8,
+      "correct": 0,
+      "settings": [
+        {
+          "step_ps": 2,
+          "method": "trap",
+          "history": 1,
+          "state": -1
+        },
+        {
+          "step_ps": 2,
+          "method": "trap",
+          "history": 0,
+          "state": -1
+        },
+        {
+          "step_ps": 2,
+          "method": "gear",
+          "history": 0,
+          "state": -1
+        },
+        {
+          "step_ps": 2,
+          "method": "gear",
+          "history": 1,
+          "state": -1
+        },
+        {
+          "step_ps": 5,
+          "method": "trap",
+          "history": 0,
+          "state": -1
+        },
+        {
+          "step_ps": 5,
+          "method": "trap",
+          "history": 1,
+          "state": -1
+        },
+        {
+          "step_ps": 5,
+          "method": "gear",
+          "history": 0,
+          "state": -1
+        },
+        {
+          "step_ps": 5,
+          "method": "gear",
+          "history": 1,
+          "state": -1
+        }
+      ]
+    },
+    "power": {
+      "tests": 8,
+      "correct": 8,
+      "settings": [
+        {
+          "step_ps": 2,
+          "method": "trap",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 2,
+          "method": "trap",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 2,
+          "method": "gear",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 2,
+          "method": "gear",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "trap",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "trap",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "gear",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "gear",
+          "history": 0,
+          "state": 1
+        }
+      ]
+    },
+    "power_clock": {
+      "tests": 8,
+      "correct": 8,
+      "settings": [
+        {
+          "step_ps": 2,
+          "method": "trap",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 2,
+          "method": "trap",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 2,
+          "method": "gear",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 2,
+          "method": "gear",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "trap",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "trap",
+          "history": 1,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "gear",
+          "history": 0,
+          "state": 1
+        },
+        {
+          "step_ps": 5,
+          "method": "gear",
+          "history": 1,
+          "state": 1
+        }
+      ]
+    }
+  },
+  "offset": {
+    "dense": {
+      "points": [
+        {
+          "edge_ns": 0.05,
+          "history": 1,
+          "lo_mV": -1.32812,
+          "hi_mV": -1.25,
+          "midpoint_mV": -1.28906
+        },
+        {
+          "edge_ns": 0.05,
+          "history": -1,
+          "lo_mV": -1.32812,
+          "hi_mV": -1.25,
+          "midpoint_mV": -1.28906
+        },
+        {
+          "edge_ns": 0.1,
+          "history": -1,
+          "lo_mV": -1.48438,
+          "hi_mV": -1.40625,
+          "midpoint_mV": -1.44531
+        },
+        {
+          "edge_ns": 0.1,
+          "history": 1,
+          "lo_mV": -1.48438,
+          "hi_mV": -1.40625,
+          "midpoint_mV": -1.44531
+        },
+        {
+          "edge_ns": 0.2,
+          "history": 1,
+          "lo_mV": -1.01563,
+          "hi_mV": -0.9375,
+          "midpoint_mV": -0.976562
+        },
+        {
+          "edge_ns": 0.2,
+          "history": -1,
+          "lo_mV": -1.09375,
+          "hi_mV": -1.01563,
+          "midpoint_mV": -1.0546900000000001
+        },
+        {
+          "edge_ns": 0.5,
+          "history": 1,
+          "lo_mV": -0.078125,
+          "hi_mV": 0.0,
+          "midpoint_mV": -0.0390625
+        },
+        {
+          "edge_ns": 0.5,
+          "history": -1,
+          "lo_mV": -0.078125,
+          "hi_mV": 0.0,
+          "midpoint_mV": -0.0390625
+        },
+        {
+          "edge_ns": 1.0,
+          "history": -1,
+          "lo_mV": 1.640625,
+          "hi_mV": 1.71875,
+          "midpoint_mV": 1.6796879999999998
+        },
+        {
+          "edge_ns": 1.0,
+          "history": 1,
+          "lo_mV": 1.640625,
+          "hi_mV": 1.71875,
+          "midpoint_mV": 1.6796879999999998
+        }
+      ],
+      "worst_abs_midpoint_mV": 1.6796879999999998,
+      "exact_half_LSB_margin_lower_mV": -0.25390625
+    },
+    "power": {
+      "points": [
+        {
+          "edge_ns": 0.05,
+          "history": 1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 0.05,
+          "history": -1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 0.1,
+          "history": 1,
+          "lo_mV": -1.6406299999999998,
+          "hi_mV": -1.5625,
+          "midpoint_mV": -1.6015599999999999
+        },
+        {
+          "edge_ns": 0.1,
+          "history": -1,
+          "lo_mV": -1.6406299999999998,
+          "hi_mV": -1.5625,
+          "midpoint_mV": -1.6015599999999999
+        },
+        {
+          "edge_ns": 0.2,
+          "history": -1,
+          "lo_mV": -1.6406299999999998,
+          "hi_mV": -1.5625,
+          "midpoint_mV": -1.6015599999999999
+        },
+        {
+          "edge_ns": 0.2,
+          "history": 1,
+          "lo_mV": -1.6406299999999998,
+          "hi_mV": -1.5625,
+          "midpoint_mV": -1.6015599999999999
+        },
+        {
+          "edge_ns": 0.5,
+          "history": 1,
+          "lo_mV": -1.7968700000000002,
+          "hi_mV": -1.71875,
+          "midpoint_mV": -1.75781
+        },
+        {
+          "edge_ns": 0.5,
+          "history": -1,
+          "lo_mV": -1.7968700000000002,
+          "hi_mV": -1.71875,
+          "midpoint_mV": -1.75781
+        },
+        {
+          "edge_ns": 1.0,
+          "history": -1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 1.0,
+          "history": 1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        }
+      ],
+      "worst_abs_midpoint_mV": 1.75781,
+      "exact_half_LSB_margin_lower_mV": -0.3320262500000002
+    },
+    "power_clock": {
+      "points": [
+        {
+          "edge_ns": 0.05,
+          "history": 1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 0.05,
+          "history": -1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 0.1,
+          "history": 1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 0.1,
+          "history": -1,
+          "lo_mV": -1.40625,
+          "hi_mV": -1.32812,
+          "midpoint_mV": -1.36719
+        },
+        {
+          "edge_ns": 0.2,
+          "history": 1,
+          "lo_mV": -1.09375,
+          "hi_mV": -1.01563,
+          "midpoint_mV": -1.0546900000000001
+        },
+        {
+          "edge_ns": 0.2,
+          "history": -1,
+          "lo_mV": -1.09375,
+          "hi_mV": -1.01563,
+          "midpoint_mV": -1.0546900000000001
+        },
+        {
+          "edge_ns": 0.5,
+          "history": 1,
+          "lo_mV": -1.09375,
+          "hi_mV": -1.01563,
+          "midpoint_mV": -1.0546900000000001
+        },
+        {
+          "edge_ns": 0.5,
+          "history": -1,
+          "lo_mV": -1.09375,
+          "hi_mV": -1.01563,
+          "midpoint_mV": -1.0546900000000001
+        },
+        {
+          "edge_ns": 1.0,
+          "history": -1,
+          "lo_mV": -0.9375,
+          "hi_mV": -0.859375,
+          "midpoint_mV": -0.8984369999999999
+        },
+        {
+          "edge_ns": 1.0,
+          "history": 1,
+          "lo_mV": -0.9375,
+          "hi_mV": -0.859375,
+          "midpoint_mV": -0.8984369999999999
+        }
+      ],
+      "worst_abs_midpoint_mV": 1.36719,
+      "exact_half_LSB_margin_lower_mV": 0.05859375
+    }
+  },
+  "pvt": {
+    "power_clock": {
+      "main": {
+        "total": 90,
+        "passed": 90
+      },
+      "hrhc": {
+        "total": 12,
+        "passed": 12
+      },
+      "extra": {
+        "total": 4,
+        "passed": 4
+      }
+    },
+    "failures": []
+  },
+  "caveat": "Engineering distributed-R/grounded-C plus lumped mutual-C approximation, not spatially resolved coupled-RC or foundry signoff.",
+  "nominal_offset": [
+    {
+      "variant": "dense",
+      "vcm": 1.2,
+      "offset_mV": -0.24414100000000002,
+      "lo_mV": -0.29296900000000003,
+      "hi_mV": -0.195313
+    },
+    {
+      "variant": "dense",
+      "vcm": 1.5,
+      "offset_mV": -0.341797,
+      "lo_mV": -0.390625,
+      "hi_mV": -0.29296900000000003
+    },
+    {
+      "variant": "power_clock",
+      "vcm": 1.2,
+      "offset_mV": -0.146484,
+      "lo_mV": -0.195313,
+      "hi_mV": -0.0976563
+    },
+    {
+      "variant": "power_clock",
+      "vcm": 1.5,
+      "offset_mV": -0.341797,
+      "lo_mV": -0.390625,
+      "hi_mV": -0.29296900000000003
+    }
+  ],
+  "preferred_candidate": "power_clock",
+  "source_mag_sha256": {
+    "dense": "8e2869aab5aba44d8df46e55018ae506b86b831d687792715ec34b17df055589",
+    "power": "f4c31ecf4e52f2db5038fd997fe89e2be608a74481b0be8368ae3072a7cc018a",
+    "power_clock": "f998c31e0c46717774183f2ff9d7026257630f3875834493d8a11749ef49d425"
+  }
+}

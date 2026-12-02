@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "wave": 12,
+    "offset": 12,
+    "audit": 6,
+    "mc": 200
+  },
+  "all_valid": true,
+  "monte_carlo": {
+    "schematic": {
+      "n": 100,
+      "mean_mV": 1.7587894473,
+      "sigma_mV": 11.035775982488364,
+      "min_mV": -22.705099999999998,
+      "max_mV": 33.44727,
+      "mean_bootstrap95_mV": [
+        -0.36330508586499977,
+        3.9443608427499983
+      ],
+      "sigma_bootstrap95_mV": [
+        9.458175697657925,
+        12.43710099880385
+      ]
+    },
+    "postlayout": {
+      "n": 100,
+      "mean_mV": 0.15234475730000008,
+      "sigma_mV": 10.816616657429503,
+      "min_mV": -22.802699999999998,
+      "max_mV": 28.85742,
+      "mean_bootstrap95_mV": [
+        -1.9130840321499998,
+        2.267604198657498
+      ],
+      "sigma_bootstrap95_mV": [
+        9.177138876918226,
+        12.281735183325601
+      ]
+    }
+  },
+  "unpaired_sigma_ratio_bootstrap95": [
+    0.80093418603881,
+    1.1949725675214369
+  ],
+  "tt_percent_change": {
+    "stable_ns": 92.92548424366693,
+    "raw80_ns": 115.58556714352224,
+    "VDD_energy_per_decision_pJ": 90.43191258980757
+  },
+  "model_hash": "94e45b577f5094e6dca7edeb0f2616059b0db19cbf5e70c8c1815724b42ee9e4",
+  "lsb_assuming_3V_span_mV": 2.9296875,
+  "half_lsb_mV": 1.46484375,
+  "test_date": "2026-11-16",
+  "rerun_on_publication": false,
+  "caveat": "100 samples/population, unpaired; fixed fabrication offset is not per-conversion noise. Audited RC is approximate."
+}
