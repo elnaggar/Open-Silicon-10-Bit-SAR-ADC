@@ -1,0 +1,4 @@
+# Preserve the recorded reference-file SHA256 across platforms.
+* -text
+*.gds binary
+*.png binary

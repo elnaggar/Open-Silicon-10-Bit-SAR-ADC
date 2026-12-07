@@ -1,0 +1,125 @@
+{
+  "strategy": "center_power_clock",
+  "ports": {
+    "Q": {
+      "original_grid": [
+        -6,
+        -6,
+        0
+      ],
+      "selected_grid": [
+        -6,
+        -6,
+        0
+      ],
+      "xy_um": [
+        -4.800000000000001,
+        -4.800000000000001
+      ],
+      "metal": 2
+    },
+    "Qb": {
+      "original_grid": [
+        -9,
+        -7,
+        0
+      ],
+      "selected_grid": [
+        -9,
+        -7,
+        0
+      ],
+      "xy_um": [
+        -7.2,
+        -5.6000000000000005
+      ],
+      "metal": 2
+    },
+    "clk": {
+      "original_grid": [
+        -2,
+        8,
+        0
+      ],
+      "selected_grid": [
+        0,
+        13,
+        1
+      ],
+      "xy_um": [
+        0.0,
+        10.4
+      ],
+      "metal": 3
+    },
+    "vinp": {
+      "original_grid": [
+        -2,
+        -1,
+        0
+      ],
+      "selected_grid": [
+        -2,
+        -1,
+        0
+      ],
+      "xy_um": [
+        -1.6,
+        -0.8
+      ],
+      "metal": 2
+    },
+    "vinn": {
+      "original_grid": [
+        2,
+        -1,
+        0
+      ],
+      "selected_grid": [
+        2,
+        -1,
+        0
+      ],
+      "xy_um": [
+        1.6,
+        -0.8
+      ],
+      "metal": 2
+    },
+    "vdd": {
+      "original_grid": [
+        -3,
+        9,
+        0
+      ],
+      "selected_grid": [
+        0,
+        9,
+        1
+      ],
+      "xy_um": [
+        0.0,
+        7.2
+      ],
+      "metal": 3
+    },
+    "vss": {
+      "original_grid": [
+        0,
+        -7,
+        0
+      ],
+      "selected_grid": [
+        0,
+        -7,
+        0
+      ],
+      "xy_um": [
+        0.0,
+        -5.6000000000000005
+      ],
+      "metal": 2
+    }
+  },
+  "scope": "Label relocation on existing conductors only. No process geometry or MOS sizing changes. New extraction and simulation required."
+}

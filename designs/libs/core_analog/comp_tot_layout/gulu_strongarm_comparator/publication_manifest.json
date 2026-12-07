@@ -1,0 +1,69 @@
+{
+  "contributor": "Gulu",
+  "github_account": "AugustXjj",
+  "upstream_repository": "elnaggar/Open-Silicon-10-Bit-SAR-ADC",
+  "upstream_base_commit": "b8052848802cd2035dc232e836c62dd87e969a73",
+  "publication_date": "2026-12-02",
+  "layout_date": "2026-11-15",
+  "status": "preliminary floorplanning / integration candidate; not tapeout signoff",
+  "original_gds_unchanged": true,
+  "gds_sha256": "486fd1709271b879a251b0da7eb72204b339e1c3625fbcda01b59326218490bb",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "e27498ea950606c180a33e7ff91a617c671a4c4e86811f1b9faf05ab7ba2eb49"
+    },
+    {
+      "path": "layer_inventory.json",
+      "sha256": "a0acab4057867413292fa16fff210370d01ef420f666456e2671cb77e0167a41"
+    },
+    {
+      "path": "layout/comp_tot_revision_candidate.gds",
+      "sha256": "486fd1709271b879a251b0da7eb72204b339e1c3625fbcda01b59326218490bb"
+    },
+    {
+      "path": "layout/comp_tot_revision_candidate.mag",
+      "sha256": "f998c31e0c46717774183f2ff9d7026257630f3875834493d8a11749ef49d425"
+    },
+    {
+      "path": "reference/comp_tot_grid_candidate.spice",
+      "sha256": "72fd293955a836cb29907093053a47c1843f8fc07d8a93a15af5aa88191db4c4"
+    },
+    {
+      "path": "reference/comp_tot_source.spice",
+      "sha256": "71fab055e178ae5f9a647da027cd44b0aad2303dad88c4046a735e046bc5a6cf"
+    },
+    {
+      "path": "reference/geometry_summary.json",
+      "sha256": "660aed517b6a75401d5e1cb3ec60bd83b3a9a8bbd0d66b6d45a16d92470f53cd"
+    },
+    {
+      "path": "reference/port_anchor_metadata.json",
+      "sha256": "2ea21f1c4a8946a6bc222876cea78b3daf552cdb74ae73dab9391fd5f2fa443f"
+    },
+    {
+      "path": "reference/source_manifest.json",
+      "sha256": "34d74d1e77c2c1a7348dd43fcf919e54e089aa9e1b35025102701bb6f2fdddc0"
+    },
+    {
+      "path": "verification/center_drc.log",
+      "sha256": "1bbc48cff7dc5dfbb15e0d3ce2d94f15e6a2a72aa00f0f652e9c263e066e64a9"
+    },
+    {
+      "path": "verification/center_lvs.log",
+      "sha256": "37c135eaed3bfe06be7776bdcf0fd5f3ee62f725f029f8ff115b89e3876f0386"
+    },
+    {
+      "path": "verification/centered_feed_summary.json",
+      "sha256": "f6e4da1ec0ccfd8092230a454ef1a72057324b721a0a2ee085049a6fbcd69e45"
+    },
+    {
+      "path": "verification/performance.csv",
+      "sha256": "443d0283467ad9b6a717adbdd8094e980f37db2ed15189bd5e4ad1b56b916eba"
+    },
+    {
+      "path": "verification/schematic_vs_pex_summary.json",
+      "sha256": "58560784d0df645ce05344e4e4ff4a9a62160ca8d7c3164ee355c34efe5e670f"
+    }
+  ]
+}

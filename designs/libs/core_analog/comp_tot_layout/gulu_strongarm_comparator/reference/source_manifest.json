@@ -1,0 +1,533 @@
+{
+  "devices": [
+    {
+      "name": "x1_XM1",
+      "nets": [
+        "x1_P",
+        "vinp",
+        "x1_tail",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.36,
+      "nf": 2,
+      "w": 2.9931,
+      "finger_w": 1.495,
+      "effective_w": 2.99
+    },
+    {
+      "name": "x1_XM2",
+      "nets": [
+        "x1_Q",
+        "vinn",
+        "x1_tail",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.36,
+      "nf": 2,
+      "w": 2.9931,
+      "finger_w": 1.495,
+      "effective_w": 2.99
+    },
+    {
+      "name": "x1_XM7",
+      "nets": [
+        "x1_tail",
+        "clk",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 8.7753,
+      "finger_w": 4.39,
+      "effective_w": 8.78
+    },
+    {
+      "name": "x1_XM3",
+      "nets": [
+        "raw_voutp",
+        "raw_voutn",
+        "x1_P",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x1_XM4",
+      "nets": [
+        "raw_voutn",
+        "raw_voutp",
+        "x1_Q",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x1_XM6",
+      "nets": [
+        "raw_voutn",
+        "raw_voutp",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 2.0,
+      "finger_w": 1.0,
+      "effective_w": 2.0
+    },
+    {
+      "name": "x1_XM5",
+      "nets": [
+        "raw_voutp",
+        "raw_voutn",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 2.0,
+      "finger_w": 1.0,
+      "effective_w": 2.0
+    },
+    {
+      "name": "x1_XM10",
+      "nets": [
+        "raw_voutn",
+        "clk",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 2.0,
+      "finger_w": 1.0,
+      "effective_w": 2.0
+    },
+    {
+      "name": "x1_XM11",
+      "nets": [
+        "x1_Q",
+        "clk",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x1_XM8",
+      "nets": [
+        "raw_voutp",
+        "clk",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 2.0,
+      "finger_w": 1.0,
+      "effective_w": 2.0
+    },
+    {
+      "name": "x1_XM9",
+      "nets": [
+        "x1_P",
+        "clk",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x7_XM1",
+      "nets": [
+        "net1",
+        "raw_voutn",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 0.5,
+      "finger_w": 0.5,
+      "effective_w": 0.5
+    },
+    {
+      "name": "x7_XM2",
+      "nets": [
+        "net1",
+        "raw_voutn",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x2_XM1",
+      "nets": [
+        "buf_voutn",
+        "net1",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 1.5,
+      "finger_w": 0.75,
+      "effective_w": 1.5
+    },
+    {
+      "name": "x2_XM2",
+      "nets": [
+        "buf_voutn",
+        "net1",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 3.0,
+      "finger_w": 1.5,
+      "effective_w": 3.0
+    },
+    {
+      "name": "x3_XM1",
+      "nets": [
+        "net2",
+        "raw_voutp",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 0.5,
+      "finger_w": 0.5,
+      "effective_w": 0.5
+    },
+    {
+      "name": "x3_XM2",
+      "nets": [
+        "net2",
+        "raw_voutp",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x4_XM1",
+      "nets": [
+        "buf_voutp",
+        "net2",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 1.5,
+      "finger_w": 0.75,
+      "effective_w": 1.5
+    },
+    {
+      "name": "x4_XM2",
+      "nets": [
+        "buf_voutp",
+        "net2",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 2,
+      "w": 3.0,
+      "finger_w": 1.5,
+      "effective_w": 3.0
+    },
+    {
+      "name": "x5_XM1",
+      "nets": [
+        "Q",
+        "buf_voutp",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM2",
+      "nets": [
+        "Q",
+        "Qb",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM3",
+      "nets": [
+        "Q",
+        "Qb",
+        "x5_net1",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM4",
+      "nets": [
+        "x5_net1",
+        "buf_voutp",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM5",
+      "nets": [
+        "Qb",
+        "buf_voutn",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM6",
+      "nets": [
+        "Qb",
+        "Q",
+        "vdd",
+        "vdd"
+      ],
+      "model": "pfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM7",
+      "nets": [
+        "Qb",
+        "Q",
+        "x5_net2",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    },
+    {
+      "name": "x5_XM8",
+      "nets": [
+        "x5_net2",
+        "buf_voutn",
+        "vss",
+        "vss"
+      ],
+      "model": "nfet_03v3",
+      "l": 0.28,
+      "nf": 1,
+      "w": 1.0,
+      "finger_w": 1.0,
+      "effective_w": 1.0
+    }
+  ],
+  "placements": {
+    "x1_XM7": [
+      -4.2,
+      4.2
+    ],
+    "x1_XM1": [
+      -12.6,
+      -21.0
+    ],
+    "x1_XM2": [
+      12.6,
+      21.0
+    ],
+    "x1_XM3": [
+      -29.4
+    ],
+    "x1_XM4": [
+      29.4
+    ],
+    "x1_XM5": [
+      -37.8,
+      -46.199999999999996
+    ],
+    "x1_XM6": [
+      37.8,
+      46.199999999999996
+    ],
+    "x1_XM8": [
+      -54.599999999999994,
+      -62.99999999999999
+    ],
+    "x1_XM10": [
+      54.599999999999994,
+      62.99999999999999
+    ],
+    "x1_XM9": [
+      -71.39999999999999
+    ],
+    "x1_XM11": [
+      71.39999999999999
+    ],
+    "x3_XM1": [
+      -79.8
+    ],
+    "x7_XM1": [
+      79.8
+    ],
+    "x3_XM2": [
+      -88.2
+    ],
+    "x7_XM2": [
+      88.2
+    ],
+    "x4_XM1": [
+      -96.60000000000001,
+      -105.00000000000001
+    ],
+    "x2_XM1": [
+      96.60000000000001,
+      105.00000000000001
+    ],
+    "x4_XM2": [
+      -113.4,
+      -121.80000000000001
+    ],
+    "x2_XM2": [
+      113.4,
+      121.80000000000001
+    ],
+    "x5_XM1": [
+      -130.20000000000002
+    ],
+    "x5_XM5": [
+      130.20000000000002
+    ],
+    "x5_XM2": [
+      -138.60000000000002
+    ],
+    "x5_XM6": [
+      138.60000000000002
+    ],
+    "x5_XM3": [
+      -147.00000000000003
+    ],
+    "x5_XM7": [
+      147.00000000000003
+    ],
+    "x5_XM4": [
+      -155.40000000000003
+    ],
+    "x5_XM8": [
+      155.40000000000003
+    ]
+  },
+  "source_ports": [
+    "vinp",
+    "vdd",
+    "vinn",
+    "clk",
+    "vss",
+    "Q",
+    "Qb"
+  ],
+  "nets": [
+    "Q",
+    "Qb",
+    "buf_voutn",
+    "buf_voutp",
+    "clk",
+    "net1",
+    "net2",
+    "raw_voutn",
+    "raw_voutp",
+    "vdd",
+    "vinn",
+    "vinp",
+    "vss",
+    "x1_P",
+    "x1_Q",
+    "x1_tail",
+    "x5_net1",
+    "x5_net2"
+  ],
+  "warning": "Grid-adjusted candidate; not approved schematic replacement. Long bus routing baseline, not parasitic-optimized."
+}

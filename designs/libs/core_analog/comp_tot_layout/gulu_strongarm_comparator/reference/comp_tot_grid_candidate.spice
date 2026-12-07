@@ -1,0 +1,29 @@
+.subckt comp_tot_revision_candidate vinp vdd vinn clk vss Q Qb
+x1_XM1 x1_P vinp x1_tail vss nfet_03v3 W=2.990000u L=0.36u
+x1_XM2 x1_Q vinn x1_tail vss nfet_03v3 W=2.990000u L=0.36u
+x1_XM7 x1_tail clk vss vss nfet_03v3 W=8.780000u L=0.28u
+x1_XM3 raw_voutp raw_voutn x1_P vss nfet_03v3 W=1.000000u L=0.28u
+x1_XM4 raw_voutn raw_voutp x1_Q vss nfet_03v3 W=1.000000u L=0.28u
+x1_XM6 raw_voutn raw_voutp vdd vdd pfet_03v3 W=2.000000u L=0.28u
+x1_XM5 raw_voutp raw_voutn vdd vdd pfet_03v3 W=2.000000u L=0.28u
+x1_XM10 raw_voutn clk vdd vdd pfet_03v3 W=2.000000u L=0.28u
+x1_XM11 x1_Q clk vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x1_XM8 raw_voutp clk vdd vdd pfet_03v3 W=2.000000u L=0.28u
+x1_XM9 x1_P clk vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x7_XM1 net1 raw_voutn vss vss nfet_03v3 W=0.500000u L=0.28u
+x7_XM2 net1 raw_voutn vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x2_XM1 buf_voutn net1 vss vss nfet_03v3 W=1.500000u L=0.28u
+x2_XM2 buf_voutn net1 vdd vdd pfet_03v3 W=3.000000u L=0.28u
+x3_XM1 net2 raw_voutp vss vss nfet_03v3 W=0.500000u L=0.28u
+x3_XM2 net2 raw_voutp vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x4_XM1 buf_voutp net2 vss vss nfet_03v3 W=1.500000u L=0.28u
+x4_XM2 buf_voutp net2 vdd vdd pfet_03v3 W=3.000000u L=0.28u
+x5_XM1 Q buf_voutp vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x5_XM2 Q Qb vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x5_XM3 Q Qb x5_net1 vss nfet_03v3 W=1.000000u L=0.28u
+x5_XM4 x5_net1 buf_voutp vss vss nfet_03v3 W=1.000000u L=0.28u
+x5_XM5 Qb buf_voutn vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x5_XM6 Qb Q vdd vdd pfet_03v3 W=1.000000u L=0.28u
+x5_XM7 Qb Q x5_net2 vss nfet_03v3 W=1.000000u L=0.28u
+x5_XM8 x5_net2 buf_voutn vss vss nfet_03v3 W=1.000000u L=0.28u
+.ends
