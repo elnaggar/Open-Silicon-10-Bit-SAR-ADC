@@ -1,0 +1,3 @@
+source /foss/pdks/gf180mcuD/libs.tech/xschem/xschemrc
+set here [file dirname [file normalize [info script]]]
+append XSCHEM_LIBRARY_PATH :$here

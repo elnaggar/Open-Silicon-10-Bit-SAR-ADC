@@ -1,0 +1,36 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+F {}
+E {}
+P 4 5 130 -60 -130 -60 -130 60 130 60 130 -60 {}
+T {@symname} 0 -54 0 0 0.22 0.22 {layer=4 hcenter=true}
+T {bootstrapped sampling switch} -130 84 0 0 0.2 0.2 {}
+T {@name} -130 -90 0 0 0.25 0.25 {}
+A 4 -72 18 2.5 0 360 {}
+A 4 72 18 2.5 0 360 {}
+A 8 -44 18 2.5 0 360 {}
+A 8 0 -16 2.5 0 360 {}
+B 5 147.5 -2.5 152.5 2.5 {name=VTOP dir=inout}
+L 7 150 0 130 0 {}
+T {VTOP} 124 -8 0 1 0.2 0.2 {}
+B 5 37.5 -82.5 42.5 -77.5 {name=VCM_EN dir=in}
+T {VCM_EN} 46 -76 0 0 0.2 0.2 {}
+B 5 37.5 77.5 42.5 82.5 {name=VCM_EN_B dir=in}
+T {VCM_EN_B} 44 40 0 0 0.2 0.2 {}
+B 5 -152.5 -2.5 -147.5 2.5 {name=VCM dir=inout}
+L 7 -150 0 -130 0 {}
+T {VCM} -124 -8 0 0 0.2 0.2 {}
+B 5 -62.5 -82.5 -57.5 -77.5 {name=VDD dir=inout}
+L 7 -60 -80 -60 -60 {}
+T {VDD} -54 -76 0 0 0.2 0.2 {}
+B 5 -62.5 77.5 -57.5 82.5 {name=VSS dir=inout}
+L 7 -60 80 -60 60 {}
+T {VSS} -56 40 0 0 0.2 0.2 {}
+T {Parameter                                            Spec       Pre typ  Pre worst corner       Post typ  Post worst corner      Result} -130 140 0 0 0.14 0.14 {layer=4 font=monospace}
+T {---------------------------------------------------------------------------------------------------------------------------------------} -130 153 0 0 0.14 0.14 {layer=4 font=monospace}

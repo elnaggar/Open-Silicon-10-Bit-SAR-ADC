@@ -1,0 +1,4 @@
+source /foss/pdks/gf180mcuD/libs.tech/xschem/xschemrc
+set here [file dirname [file normalize [info script]]]
+set SAR_ADC_TOP_DIR $here
+append XSCHEM_LIBRARY_PATH :$here:[file normalize [file join $here ../boot_switch]]:[file normalize [file join $here ../cdac_driver_array]]:[file normalize [file join $here ../cdac10]]:[file normalize [file join $here ../vref_decap]]
