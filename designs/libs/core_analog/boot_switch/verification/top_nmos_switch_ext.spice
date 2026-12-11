@@ -1,0 +1,218 @@
+* NGSPICE file created from top_nmos_switch.ext - technology: gf180mcuD
+
+.subckt XMCD a_n340_n507# a_n252_n668# a_n52_n624# a_564_n692#
+X0 a_n52_n624# a_n252_n668# a_n340_n507# a_564_n692# nfet_03v3 ad=1.56p pd=6.52u as=2.56395p ps=12.88u w=6u l=1u
+X1 a_n340_n507# a_n252_n668# a_n52_n624# a_564_n692# nfet_03v3 ad=2.56395p pd=12.88u as=1.56p ps=6.52u w=6u l=1u
+.ends
+
+.subckt XMN2c a_n516_n347# a_740_n492# a_n436_396# a_n372_n424#
+X0 a_n372_n424# a_n436_396# a_n516_n347# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+X1 a_n516_n347# a_n436_396# a_n372_n424# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X2 a_n516_n347# a_n436_396# a_n372_n424# a_740_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+X3 a_n372_n424# a_n436_396# a_n516_n347# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X4 a_n516_n347# a_n436_396# a_n372_n424# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X5 a_n372_n424# a_n436_396# a_n516_n347# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+.ends
+
+.subckt Xcb m3_n2490_n140# m3_2290_n140#
+X0 m3_n2490_n140# m3_2290_n140# cap_mim_2f0_m4m5_noshield c_width=18u c_length=18u
+.ends
+
+.subckt XMSW a_n212_n524# a_n356_n427# a_580_n592# a_n276_496#
+X0 a_n212_n524# a_n276_496# a_n356_n427# a_580_n592# nfet_03v3 ad=1.3p pd=5.52u as=1.3p ps=5.52u w=5u l=0.28u
+X1 a_n356_n427# a_n276_496# a_n212_n524# a_580_n592# nfet_03v3 ad=2.13695p pd=10.88u as=1.3p ps=5.52u w=5u l=0.28u
+X2 a_n212_n524# a_n276_496# a_n356_n427# a_580_n592# nfet_03v3 ad=1.3p pd=5.52u as=2.13695p ps=10.88u w=5u l=0.28u
+X3 a_n356_n427# a_n276_496# a_n212_n524# a_580_n592# nfet_03v3 ad=1.3p pd=5.52u as=1.3p ps=5.52u w=5u l=0.28u
+.ends
+
+.subckt XMpu a_n488_n107# w_n614_n294# a_400_n124# a_n400_n168#
+X0 a_400_n124# a_n400_n168# a_n488_n107# w_n614_n294# pfet_03v3 ad=0.42895p pd=2.88u as=0.42895p ps=2.88u w=1u l=4u
+.ends
+
+.subckt XMP1 a_n116_n347# a_28_n424# a_n36_396# w_n242_n594#
+X0 a_28_n424# a_n36_396# a_n116_n347# w_n242_n594# pfet_03v3 ad=1.70995p pd=8.88u as=1.70995p ps=8.88u w=4u l=0.28u
+.ends
+
+.subckt XMCI a_n340_n507# a_n252_n668# a_n52_n624# a_564_n692#
+X0 a_n52_n624# a_n252_n668# a_n340_n507# a_564_n692# nfet_03v3 ad=1.56p pd=6.52u as=2.56395p ps=12.88u w=6u l=1u
+X1 a_n340_n507# a_n252_n668# a_n52_n624# a_564_n692# nfet_03v3 ad=2.56395p pd=12.88u as=1.56p ps=6.52u w=6u l=1u
+.ends
+
+.subckt XMP2 a_n116_n347# a_28_n424# a_n36_396# w_n242_n594#
+X0 a_28_n424# a_n36_396# a_n116_n347# w_n242_n594# pfet_03v3 ad=1.70995p pd=8.88u as=1.70995p ps=8.88u w=4u l=0.28u
+.ends
+
+.subckt XMP3 a_28_n224# a_n36_196# w_n242_n394# a_n116_n187#
+X0 a_28_n224# a_n36_196# a_n116_n187# w_n242_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt XMN1 a_n852_n424# a_n996_n347# a_n916_396# a_1220_n492#
+X0 a_n996_n347# a_n916_396# a_n852_n424# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X1 a_n852_n424# a_n916_396# a_n996_n347# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X2 a_n996_n347# a_n916_396# a_n852_n424# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X3 a_n852_n424# a_n916_396# a_n996_n347# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X4 a_n996_n347# a_n916_396# a_n852_n424# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X5 a_n852_n424# a_n916_396# a_n996_n347# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X6 a_n852_n424# a_n916_396# a_n996_n347# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X7 a_n996_n347# a_n916_396# a_n852_n424# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X8 a_n852_n424# a_n916_396# a_n996_n347# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X9 a_n996_n347# a_n916_396# a_n852_n424# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X10 a_n852_n424# a_n916_396# a_n996_n347# a_1220_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+X11 a_n996_n347# a_n916_396# a_n852_n424# a_1220_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+.ends
+
+.subckt XMI3N a_580_n492# a_n276_396# a_n212_n424# a_n356_n347#
+X0 a_n212_n424# a_n276_396# a_n356_n347# a_580_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X1 a_n356_n347# a_n276_396# a_n212_n424# a_580_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+X2 a_n212_n424# a_n276_396# a_n356_n347# a_580_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+X3 a_n356_n347# a_n276_396# a_n212_n424# a_580_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+.ends
+
+.subckt XMI2N a_580_n492# a_n276_396# a_n212_n424# a_n356_n347#
+X0 a_n212_n424# a_n276_396# a_n356_n347# a_580_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X1 a_n356_n347# a_n276_396# a_n212_n424# a_580_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+X2 a_n212_n424# a_n276_396# a_n356_n347# a_580_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+X3 a_n356_n347# a_n276_396# a_n212_n424# a_580_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+.ends
+
+.subckt XMN2 a_n516_n347# a_740_n492# a_n436_396# a_n372_n424#
+X0 a_n372_n424# a_n436_396# a_n516_n347# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+X1 a_n516_n347# a_n436_396# a_n372_n424# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X2 a_n516_n347# a_n436_396# a_n372_n424# a_740_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+X3 a_n372_n424# a_n436_396# a_n516_n347# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X4 a_n516_n347# a_n436_396# a_n372_n424# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+X5 a_n372_n424# a_n436_396# a_n516_n347# a_740_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.04p ps=4.52u w=4u l=0.28u
+.ends
+
+.subckt XMI3P a_n116_n347# a_28_n424# a_n36_396# w_n242_n594#
+X0 a_28_n424# a_n36_396# a_n116_n347# w_n242_n594# pfet_03v3 ad=1.70995p pd=8.88u as=1.70995p ps=8.88u w=4u l=0.28u
+.ends
+
+.subckt XMN3 a_n116_n347# a_340_n492# a_28_n424# a_n36_396#
+X0 a_28_n424# a_n36_396# a_n116_n347# a_340_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.70995p ps=8.88u w=4u l=0.28u
+.ends
+
+.subckt XMI1N a_340_n192# a_n36_96# a_28_n124# a_n116_n107#
+X0 a_28_n124# a_n36_96# a_n116_n107# a_340_n192# nfet_03v3 ad=0.42895p pd=2.88u as=0.42895p ps=2.88u w=1u l=0.28u
+.ends
+
+.subckt XMI2P a_28_n824# a_n116_n667# a_n36_796# w_n242_n994#
+X0 a_28_n824# a_n36_796# a_n116_n667# w_n242_n994# pfet_03v3 ad=3.41795p pd=16.88u as=3.41795p ps=16.88u w=8u l=0.28u
+.ends
+
+.subckt XMI1P a_n36_96# a_28_n124# a_n116_n107# w_n242_n294#
+X0 a_28_n124# a_n36_96# a_n116_n107# w_n242_n294# pfet_03v3 ad=0.42895p pd=2.88u as=0.42895p ps=2.88u w=1u l=0.28u
+.ends
+
+.subckt XMN4 a_28_n224# a_n36_196# a_n116_n187# a_340_n292#
+X0 a_28_n224# a_n36_196# a_n116_n187# a_340_n292# nfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt XMDN a_n212_n324# a_n356_n267# a_580_n392# a_n276_296#
+X0 a_n212_n324# a_n276_296# a_n356_n267# a_580_n392# nfet_03v3 ad=0.78p pd=3.52u as=1.28295p ps=6.88u w=3u l=0.28u
+X1 a_n356_n267# a_n276_296# a_n212_n324# a_580_n392# nfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X2 a_n212_n324# a_n276_296# a_n356_n267# a_580_n392# nfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X3 a_n356_n267# a_n276_296# a_n212_n324# a_580_n392# nfet_03v3 ad=1.28295p pd=6.88u as=0.78p ps=3.52u w=3u l=0.28u
+.ends
+
+.subckt XMDP a_28_n224# a_n36_196# w_n242_n394# a_n116_n187#
+X0 a_28_n224# a_n36_196# a_n116_n187# w_n242_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt XMCP a_n340_n507# w_n466_n794# a_n252_n668# a_n52_n624#
+X0 a_n340_n507# a_n252_n668# a_n52_n624# w_n466_n794# pfet_03v3 ad=2.56395p pd=12.88u as=1.56p ps=6.52u w=6u l=1u
+X1 a_n52_n624# a_n252_n668# a_n340_n507# w_n466_n794# pfet_03v3 ad=1.56p pd=6.52u as=2.56395p ps=12.88u w=6u l=1u
+.ends
+
+.subckt Xcenb m3_n1690_n140# m3_1490_n140#
+X0 m3_n1690_n140# m3_1490_n140# cap_mim_2f0_m4m5_noshield c_width=10u c_length=10u
+.ends
+
+.subckt XMk1 a_28_n224# a_n36_196# w_n242_n394# a_n116_n187#
+X0 a_28_n224# a_n36_196# a_n116_n187# w_n242_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt XMk2 a_28_n224# a_n36_196# w_n242_n394# a_n116_n187#
+X0 a_28_n224# a_n36_196# a_n116_n187# w_n242_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt XMg1 a_n116_396# a_n52_n424# a_n196_n347# a_420_n492#
+X0 a_n196_n347# a_n116_396# a_n52_n424# a_420_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+X1 a_n52_n424# a_n116_396# a_n196_n347# a_420_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+.ends
+
+.subckt XMg2 a_n116_396# a_n52_n424# a_n196_n347# a_420_n492#
+X0 a_n196_n347# a_n116_396# a_n52_n424# a_420_n492# nfet_03v3 ad=1.70995p pd=8.88u as=1.04p ps=4.52u w=4u l=0.28u
+X1 a_n52_n424# a_n116_396# a_n196_n347# a_420_n492# nfet_03v3 ad=1.04p pd=4.52u as=1.70995p ps=8.88u w=4u l=0.28u
+.ends
+
+.subckt XCsw m3_2090_n140# m3_n2290_n140#
+X0 m3_n2290_n140# m3_2090_n140# cap_mim_2f0_m4m5_noshield c_width=16u c_length=16u
+.ends
+
+.subckt XMd1 w_n264_n394# a_50_n224# a_n50_n268# a_n138_n187#
+X0 a_50_n224# a_n50_n268# a_n138_n187# w_n264_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.5u
+.ends
+
+.subckt XMd2 w_n264_n394# a_50_n224# a_n50_n268# a_n138_n187#
+X0 a_50_n224# a_n50_n268# a_n138_n187# w_n264_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.5u
+.ends
+
+.subckt XMd3 w_n264_n394# a_50_n224# a_n50_n268# a_n138_n187#
+X0 a_50_n224# a_n50_n268# a_n138_n187# w_n264_n394# pfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.5u
+.ends
+
+.subckt XRb1 a_n240_n1963# a_40_n1963# VSUBS
+X0 a_40_n1963# a_n240_n1963# VSUBS ppolyf_u_1k r_width=1u r_length=37.44u
+.ends
+
+.subckt XRb2 a_n240_n1963# a_40_n1963# VSUBS
+X0 a_40_n1963# a_n240_n1963# VSUBS ppolyf_u_1k r_width=1u r_length=37.44u
+.ends
+
+.subckt XRb3 a_n240_n1963# a_40_n1963# VSUBS
+X0 a_40_n1963# a_n240_n1963# VSUBS ppolyf_u_1k r_width=1u r_length=37.44u
+.ends
+
+.subckt XRb4 a_n240_n1963# a_40_n1963# VSUBS
+X0 a_40_n1963# a_n240_n1963# VSUBS ppolyf_u_1k r_width=1u r_length=37.44u
+.ends
+
+.subckt top_nmos_switch VTOP VCM_EN VCM_EN_B VCM VDD VSS
+XXMCD VSS m3_19059_4530# VSS VSS XMCD
+XXMN2c m3_287_4130# VSS m3_1230_2695# m3_430_n634# XMN2c
+XXcb m3_110_4295# m3_7263_5480# Xcb
+XXMSW VTOP VCM VSS m3_287_4130# XMSW
+XXMpu VDD VDD m3_1230_2695# m3_11790_16# XMpu
+XXMP1 m3_1230_2695# m3_110_4295# m3_287_4130# m3_110_4295# XMP1
+XXMCI VSS m3_7950_16# VSS VSS XMCI
+XXMP2 m3_110_4295# m3_287_4130# m3_207_4939# m3_110_4295# XMP2
+XXMP3 m3_207_4939# m3_7950_16# m3_1230_2695# m3_1230_2695# XMP3
+XXMN1 VSS m3_6830_n164# m3_19059_4530# VSS XMN1
+XXMI3N VSS m3_5047_560# m3_9870_905# VSS XMI3N
+XXMI2N VSS m3_7950_16# m3_19059_4530# m3_9870_905# XMI2N
+XXMN2 VSS VSS m3_545_660# m3_430_n634# XMN2
+XXMI3P m3_1230_2695# m3_19059_4530# m3_5047_560# m3_1230_2695# XMI3P
+XXMN3 VCM VSS m3_6830_n164# m3_287_4130# XMN3
+XXMI1N VSS m3_545_660# VSS m3_7950_16# XMI1N
+XXMI2P m3_19059_4530# m3_1230_2695# m3_7950_16# m3_1230_2695# XMI2P
+XXMI1P m3_545_660# m3_7950_16# m3_1230_2695# m3_1230_2695# XMI1P
+XXMN4 m3_207_4939# m3_5047_560# m3_6830_n164# VSS XMN4
+XXMDN m3_430_n634# m3_430_n634# VSS m3_5047_560# XMDN
+XXMDP m3_19059_4530# m3_545_660# m3_1230_2695# m3_19059_4530# XMDP
+XXMCP m3_1230_2695# m3_1230_2695# m3_7950_16# m3_1230_2695# XMCP
+XXcenb m3_545_660# VSS Xcenb
+XXMk1 m3_5047_560# m3_545_660# m3_1230_2695# m3_1230_2695# XMk1
+XXMk2 m3_545_660# m3_5047_560# m3_1230_2695# m3_1230_2695# XMk2
+XXMg1 m3_1230_2695# m3_5047_560# VCM_EN VSS XMg1
+XXMg2 m3_1230_2695# m3_545_660# VCM_EN_B VSS XMg2
+XXCsw VSS m3_1230_2695# XCsw
+XXMd1 m3_1230_2695# m3_27447_460# m3_27447_460# m3_1230_2695# XMd1
+XXMd2 m3_27447_460# m3_11790_16# m3_11790_16# m3_27447_460# XMd2
+XXMd3 m3_11790_16# VSS VSS m3_11790_16# XMd3
+XXRb1 m3_7263_5480# m3_7993_3700# VSS XRb1
+XXRb2 m3_7993_3700# m3_8750_3335# VSS XRb2
+XXRb3 m3_8750_3335# m3_9550_1575# VSS XRb3
+XXRb4 m3_9550_1575# m3_6830_n164# VSS XRb4
+.ends
+

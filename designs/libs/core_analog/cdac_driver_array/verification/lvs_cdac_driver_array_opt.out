@@ -1,0 +1,105 @@
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+Flattening unmatched subcell XM1 in circuit bp_buffer_medium (0)(1 instance)
+Flattening unmatched subcell XM2 in circuit bp_buffer_medium (0)(1 instance)
+Flattening unmatched subcell XM3 in circuit bp_buffer_medium (0)(1 instance)
+Flattening unmatched subcell XM4 in circuit bp_buffer_medium (0)(1 instance)
+
+Class bp_buffer_medium (0):  Merged 19 parallel devices.
+Subcircuit summary:
+Circuit 1: bp_buffer_medium                |Circuit 2: bp_buffer_medium                
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (12->2)                          |pfet_03v3 (2)                              
+nfet_03v3 (11->2)                          |nfet_03v3 (2)                              
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: bp_buffer_medium                |Circuit 2: bp_buffer_medium                
+-------------------------------------------|-------------------------------------------
+m1_3323_207#                               |IN **Mismatch**                            
+m1_520_n104#                               |OUT **Mismatch**                           
+w_200_1300#                                |VDD **Mismatch**                           
+XM4/VSUBS                                  |VSS **Mismatch**                           
+---------------------------------------------------------------------------------------
+Cell pin lists for bp_buffer_medium and bp_buffer_medium altered to match.
+Device classes bp_buffer_medium and bp_buffer_medium are equivalent.
+
+Flattening instances of bp_buffer_medium in cell cdac_driver_array_opt (0) makes a better match
+Flattening instances of bp_buffer_medium in cell cdac_driver_array_opt (1) makes a better match
+Making another compare attempt.
+
+Subcircuit summary:
+Circuit 1: cdac_driver_array_opt           |Circuit 2: cdac_driver_array_opt           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (24)                             |pfet_03v3 (24)                             
+nfet_03v3 (24)                             |nfet_03v3 (24)                             
+Number of devices: 48                      |Number of devices: 48                      
+Number of nets: 34                         |Number of nets: 34                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 10 symmetries.
+
+Subcircuit pins:
+Circuit 1: cdac_driver_array_opt           |Circuit 2: cdac_driver_array_opt           
+-------------------------------------------|-------------------------------------------
+IN[0]                                      |IN[0]                                      
+IN[1]                                      |IN[1]                                      
+IN[2]                                      |IN[2]                                      
+IN[3]                                      |IN[3]                                      
+IN[4]                                      |IN[4]                                      
+IN[5]                                      |IN[5]                                      
+IN[6]                                      |IN[6]                                      
+IN[7]                                      |IN[7]                                      
+SW_OUT[0]                                  |SW_OUT[0]                                  
+SW_OUT[1]                                  |SW_OUT[1]                                  
+SW_OUT[2]                                  |SW_OUT[2]                                  
+SW_OUT[3]                                  |SW_OUT[3]                                  
+SW_OUT[4]                                  |SW_OUT[4]                                  
+SW_OUT[5]                                  |SW_OUT[5]                                  
+SW_OUT[6]                                  |SW_OUT[6]                                  
+SW_OUT[7]                                  |SW_OUT[7]                                  
+IN[8]                                      |IN[8]                                      
+IN[9]                                      |IN[9]                                      
+SW_OUT[8]                                  |SW_OUT[8]                                  
+SW_OUT[9]                                  |SW_OUT[9]                                  
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cdac_driver_array_opt and cdac_driver_array_opt are equivalent.
+
+Final result: Circuits match uniquely.
+.

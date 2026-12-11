@@ -1,0 +1,38 @@
+* LVS reference: top_nmos_switch from golden__diff_cdac_opt_bootx_c24h_e10.spice
+.subckt top_nmos_switch VTOP VCM_EN VCM_EN_B VCM VDD VSS
+XMg1 en_sw vddsw VCM_EN VSS nfet_03v3 L=0.28u W=8u nf=2
+XMg2 enb_sw vddsw VCM_EN_B VSS nfet_03v3 L=0.28u W=8u nf=2
+XMk1 en_sw enb_sw vddsw vddsw pfet_03v3 L=0.28u W=2u nf=1
+XMk2 enb_sw en_sw vddsw vddsw pfet_03v3 L=0.28u W=2u nf=1
+XMpu vddsw vd_2 VDD VDD pfet_03v3 L=4u W=1u nf=1
+XCsw vddsw VSS cap_mim_2f0fF c_width=16.0e-6 c_length=16.0e-6
+XMd1 vd_1 vd_1 vddsw vddsw pfet_03v3 L=0.5u W=2u nf=1
+XMd2 vd_2 vd_2 vd_1 vd_1 pfet_03v3 L=0.5u W=2u nf=1
+XMd3 VSS VSS vd_2 vd_2 pfet_03v3 L=0.5u W=2u nf=1
+Xcb tp btc cap_mim_2f0fF c_width=18.0e-6 c_length=18.0e-6
+XRb1 btc rbm1 VSS ppolyf_u_1k r_width=1e-6 r_length=37.44e-6
+XRb2 rbm1 rbm2 VSS ppolyf_u_1k r_width=1e-6 r_length=37.44e-6
+XRb3 rbm2 rbm3 VSS ppolyf_u_1k r_width=1e-6 r_length=37.44e-6
+XRb4 rbm3 bt VSS ppolyf_u_1k r_width=1e-6 r_length=37.44e-6
+XMP1 tp gt vddsw tp pfet_03v3 L=0.28u W=4u nf=1
+XMN1 bt enbd VSS VSS nfet_03v3 L=0.28u W=48u nf=12
+XMI1N enbi enb_sw VSS VSS nfet_03v3 L=0.28u W=1u nf=1
+XMI1P enbi enb_sw vddsw vddsw pfet_03v3 L=0.28u W=1u nf=1
+XMI2N enbd enbi nx VSS nfet_03v3 L=0.28u W=16u nf=4
+XMI3N nx en_sw VSS VSS nfet_03v3 L=0.28u W=16u nf=4
+XMI2P enbd enbi vddsw vddsw pfet_03v3 L=0.28u W=8u nf=1
+XMI3P enbd en_sw vddsw vddsw pfet_03v3 L=0.28u W=4u nf=1
+XMCI VSS enbi VSS VSS nfet_03v3 L=1u W=12u nf=2
+XMCD VSS enbd VSS VSS nfet_03v3 L=1u W=12u nf=2
+XMCP vddsw enbi vddsw vddsw pfet_03v3 L=1u W=12u nf=2
+XMDN nmid en_sw nmid VSS nfet_03v3 L=0.28u W=12u nf=4
+XMDP enbd enb_sw enbd vddsw pfet_03v3 L=0.28u W=2u nf=1
+XMN2c gt vddsw nmid VSS nfet_03v3 L=0.28u W=24u nf=6
+XMN2 nmid enb_sw VSS VSS nfet_03v3 L=0.28u W=24u nf=6
+XMN3 bt gt VCM VSS nfet_03v3 L=0.28u W=4u nf=1
+XMP2 gt ngb tp tp pfet_03v3 L=0.28u W=4u nf=1
+XMN4 ngb en_sw bt VSS nfet_03v3 L=0.28u W=2u nf=1
+XMP3 ngb enbi vddsw vddsw pfet_03v3 L=0.28u W=2u nf=1
+XMSW VTOP gt VCM VSS nfet_03v3 L=0.28u W=20u nf=4
+Xcenb enb_sw VSS cap_mim_2f0fF c_width=10.0e-6 c_length=10.0e-6
+.ends

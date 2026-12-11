@@ -1,0 +1,334 @@
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0_m4m5_noshield are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0_m4m5_noshield       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0_m4m5_noshield are equivalent.
+Flattening unmatched subcell XM1 in circuit bp_buffer_medium (0)(1 instance)
+Flattening unmatched subcell XM2 in circuit bp_buffer_medium (0)(1 instance)
+Flattening unmatched subcell XM3 in circuit bp_buffer_medium (0)(1 instance)
+Flattening unmatched subcell XM4 in circuit bp_buffer_medium (0)(1 instance)
+
+Class bp_buffer_medium (0):  Merged 19 parallel devices.
+Subcircuit summary:
+Circuit 1: bp_buffer_medium                |Circuit 2: bp_buffer_medium                
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (12->2)                          |pfet_03v3 (2)                              
+nfet_03v3 (11->2)                          |nfet_03v3 (2)                              
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: bp_buffer_medium                |Circuit 2: bp_buffer_medium                
+-------------------------------------------|-------------------------------------------
+m1_3323_207#                               |IN **Mismatch**                            
+m1_520_n104#                               |OUT **Mismatch**                           
+w_200_1300#                                |VDD **Mismatch**                           
+XM4/VSUBS                                  |VSS **Mismatch**                           
+---------------------------------------------------------------------------------------
+Cell pin lists for bp_buffer_medium and bp_buffer_medium altered to match.
+Device classes bp_buffer_medium and bp_buffer_medium are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0fF is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+
+Class comp_tot_revision_candidate (0):  Merged 11 parallel devices.
+Subcircuit summary:
+Circuit 1: comp_tot_revision_candidate     |Circuit 2: comp_tot_revision_candidate     
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (20->14)                         |pfet_03v3 (14)                             
+nfet_03v3 (18->13)                         |nfet_03v3 (13)                             
+Number of devices: 27                      |Number of devices: 27                      
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: comp_tot_revision_candidate     |Circuit 2: comp_tot_revision_candidate     
+-------------------------------------------|-------------------------------------------
+vinn                                       |vinn                                       
+vinp                                       |vinp                                       
+vss                                        |vss                                        
+clk                                        |clk                                        
+Q                                          |Q                                          
+Qb                                         |Qb                                         
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes comp_tot_revision_candidate and comp_tot_revision_candidate are equivalent.
+Flattening unmatched subcell XMCD in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMN2c in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMSW in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell Xcb in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMP1 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMpu in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMP2 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMCI in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMI3N in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMN1 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMP3 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMN2 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMI2N in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMI1N in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMN3 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMI3P in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMDN in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMN4 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMI1P in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMI2P in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMDP in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell Xcenb in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMCP in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMk1 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMk2 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMg1 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMg2 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XCsw in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMd1 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMd3 in circuit top_nmos_switch (0)(1 instance)
+Flattening unmatched subcell XMd2 in circuit top_nmos_switch (0)(1 instance)
+
+Class top_nmos_switch (0):  Merged 48 parallel devices.
+Subcircuit summary:
+Circuit 1: top_nmos_switch                 |Circuit 2: top_nmos_switch                 
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (63->17)                         |nfet_03v3 (17)                             
+cap_mim_2f0_m4m5_noshield (3)              |cap_mim_2f0_m4m5_noshield (3)              
+pfet_03v3 (13->11)                         |pfet_03v3 (11)                             
+Number of devices: 31                      |Number of devices: 31                      
+Number of nets: 19                         |Number of nets: 19                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: top_nmos_switch                 |Circuit 2: top_nmos_switch                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VCM                                        |VCM                                        
+VCM_EN                                     |VCM_EN                                     
+VCM_EN_B                                   |VCM_EN_B                                   
+VTOP                                       |VTOP                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes top_nmos_switch and top_nmos_switch are equivalent.
+
+Class DIFF_CDAC10_QUADCC_GF180_TOP (0):  Merged 2289 parallel devices.
+Class DIFF_CDAC10_QUADCC_GF180_TOP (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: DIFF_CDAC10_QUADCC_GF180_TOP    |Circuit 2: DIFF_CDAC10_QUADCC_GF180_TOP    
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (2312->23)       |cap_mim_2f0_m4m5_noshield (2312->23)       
+Number of devices: 23                      |Number of devices: 23                      
+Number of nets: 23                         |Number of nets: 23                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DIFF_CDAC10_QUADCC_GF180_TOP    |Circuit 2: DIFF_CDAC10_QUADCC_GF180_TOP    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+SW_N[0]                                    |SW_N[0]                                    
+SW_P[0]                                    |SW_P[0]                                    
+SW_N[1]                                    |SW_N[1]                                    
+SW_P[1]                                    |SW_P[1]                                    
+SW_N[2]                                    |SW_N[2]                                    
+SW_P[2]                                    |SW_P[2]                                    
+SW_N[3]                                    |SW_N[3]                                    
+SW_P[3]                                    |SW_P[3]                                    
+SW_N[4]                                    |SW_N[4]                                    
+SW_P[4]                                    |SW_P[4]                                    
+SW_N[5]                                    |SW_N[5]                                    
+SW_P[5]                                    |SW_P[5]                                    
+SW_N[6]                                    |SW_N[6]                                    
+SW_P[6]                                    |SW_P[6]                                    
+SW_N[7]                                    |SW_N[7]                                    
+SW_P[7]                                    |SW_P[7]                                    
+SW_N[8]                                    |SW_N[8]                                    
+SW_P[8]                                    |SW_P[8]                                    
+SW_N[9]                                    |SW_N[9]                                    
+SW_P[9]                                    |SW_P[9]                                    
+VOUT_N                                     |VOUT_N                                     
+VOUT_P                                     |VOUT_P                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DIFF_CDAC10_QUADCC_GF180_TOP and DIFF_CDAC10_QUADCC_GF180_TOP are equivalent.
+Flattening unmatched subcell XC0 in circuit vref_decap (0)(1 instance)
+Flattening unmatched subcell XC1 in circuit vref_decap (0)(1 instance)
+
+Class vref_decap (0):  Merged 1 parallel devices.
+Class vref_decap (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: vref_decap                      |Circuit 2: vref_decap                      
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (2->1)           |cap_mim_2f0_m4m5_noshield (2->1)           
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: vref_decap                      |Circuit 2: vref_decap                      
+-------------------------------------------|-------------------------------------------
+VREF                                       |VREF                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes vref_decap and vref_decap are equivalent.
+
+Flattening instances of bp_buffer_medium in cell cdac_driver_array_opt (0) makes a better match
+Flattening instances of bp_buffer_medium in cell cdac_driver_array_opt (1) makes a better match
+Making another compare attempt.
+
+Subcircuit summary:
+Circuit 1: cdac_driver_array_opt           |Circuit 2: cdac_driver_array_opt           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (26)                             |pfet_03v3 (26)                             
+nfet_03v3 (26)                             |nfet_03v3 (26)                             
+Number of devices: 52                      |Number of devices: 52                      
+Number of nets: 35                         |Number of nets: 35                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 10 symmetries.
+
+Subcircuit pins:
+Circuit 1: cdac_driver_array_opt           |Circuit 2: cdac_driver_array_opt           
+-------------------------------------------|-------------------------------------------
+IN[0]                                      |IN[0]                                      
+IN[1]                                      |IN[1]                                      
+IN[2]                                      |IN[2]                                      
+IN[3]                                      |IN[3]                                      
+IN[4]                                      |IN[4]                                      
+IN[5]                                      |IN[5]                                      
+IN[6]                                      |IN[6]                                      
+IN[7]                                      |IN[7]                                      
+SW_OUT[0]                                  |SW_OUT[0]                                  
+SW_OUT[1]                                  |SW_OUT[1]                                  
+SW_OUT[2]                                  |SW_OUT[2]                                  
+SW_OUT[3]                                  |SW_OUT[3]                                  
+SW_OUT[4]                                  |SW_OUT[4]                                  
+SW_OUT[5]                                  |SW_OUT[5]                                  
+SW_OUT[6]                                  |SW_OUT[6]                                  
+SW_OUT[7]                                  |SW_OUT[7]                                  
+IN[8]                                      |IN[8]                                      
+SW_OUT[8]                                  |SW_OUT[8]                                  
+IN[9]                                      |IN[9]                                      
+SW_OUT[9]                                  |SW_OUT[9]                                  
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cdac_driver_array_opt and cdac_driver_array_opt are equivalent.
+
+Subcircuit summary:
+Circuit 1: sar_adc_core                    |Circuit 2: sar_adc_core                    
+-------------------------------------------|-------------------------------------------
+comp_tot_revision_candidate (1)            |comp_tot_revision_candidate (1)            
+top_nmos_switch (2)                        |top_nmos_switch (2)                        
+DIFF_CDAC10_QUADCC_GF180_TOP (1)           |DIFF_CDAC10_QUADCC_GF180_TOP (1)           
+vref_decap (2)                             |vref_decap (2)                             
+cdac_driver_array_opt (2)                  |cdac_driver_array_opt (2)                  
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 52                         |Number of nets: 52                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 1 symmetry.
+
+Subcircuit pins:
+Circuit 1: sar_adc_core                    |Circuit 2: sar_adc_core                    
+-------------------------------------------|-------------------------------------------
+VREF                                       |VREF                                       
+SAMP                                       |SAMP                                       
+SAMP_B                                     |SAMP_B                                     
+AVSS                                       |AVSS                                       
+VOUT_P                                     |VOUT_P                                     
+AVDD                                       |AVDD                                       
+VOUT_N                                     |VOUT_N                                     
+VIN_N                                      |VIN_N                                      
+VIN_P                                      |VIN_P                                      
+DACP[9]                                    |DACP[9]                                    
+DACN[9]                                    |DACN[9]                                    
+DACP[8]                                    |DACP[8]                                    
+DACN[8]                                    |DACN[8]                                    
+DACP[7]                                    |DACP[7]                                    
+DACN[7]                                    |DACN[7]                                    
+DACP[6]                                    |DACP[6]                                    
+DACN[6]                                    |DACN[6]                                    
+DACP[5]                                    |DACP[5]                                    
+DACN[5]                                    |DACN[5]                                    
+DACP[4]                                    |DACP[4]                                    
+DACN[4]                                    |DACN[4]                                    
+DACP[3]                                    |DACP[3]                                    
+DACN[3]                                    |DACN[3]                                    
+DACP[2]                                    |DACP[2]                                    
+DACN[2]                                    |DACN[2]                                    
+DACP[1]                                    |DACP[1]                                    
+DACN[1]                                    |DACN[1]                                    
+DACP[0]                                    |DACP[0]                                    
+DACN[0]                                    |DACN[0]                                    
+CMP_CLK                                    |CMP_CLK                                    
+COMP_Q                                     |COMP_Q                                     
+COMP_QB                                    |COMP_QB                                    
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sar_adc_core and sar_adc_core are equivalent.
+
+Final result: Circuits match uniquely.
+.

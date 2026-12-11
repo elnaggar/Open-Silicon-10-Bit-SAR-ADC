@@ -1,0 +1,15 @@
+* NGSPICE file created from vref_decap.ext - technology: gf180mcuD
+
+.subckt XC0 m3_n6090_n140# m3_5890_n140#
+X0 m3_n6090_n140# m3_5890_n140# cap_mim_2f0_m4m5_noshield c_width=54u c_length=58u
+.ends
+
+.subckt XC1 m3_n6090_n140# m3_5890_n140#
+X0 m3_n6090_n140# m3_5890_n140# cap_mim_2f0_m4m5_noshield c_width=54u c_length=58u
+.ends
+
+.subckt vref_decap VREF VSS
+XXC0 VREF VSS XC0
+XXC1 VREF VSS XC1
+.ends
+

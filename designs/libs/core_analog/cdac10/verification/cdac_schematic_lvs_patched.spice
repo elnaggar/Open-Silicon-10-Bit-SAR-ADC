@@ -1,0 +1,31 @@
+* Schematic netlist for LVS comparison (capacitors only, no switches)
+.subckt DIFF_CDAC10_QUADCC_FLAT SW_P[0] SW_P[1] SW_P[2] SW_P[3] SW_P[4] SW_P[5] SW_P[6] SW_P[7] SW_P[8] SW_P[9] SW_N[0] SW_N[1] SW_N[2] SW_N[3] SW_N[4] SW_N[5] SW_N[6] SW_N[7] SW_N[8] SW_N[9] VOUT_P VOUT_N VSS
+
+XLSB_dummy_n VOUT_N VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6
+Xbo_n VOUT_N SW_N[0] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6
+Xb1_n VOUT_N SW_N[1] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+Xb2_n VOUT_N SW_N[2] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=4
+Xb3_n VOUT_N SW_N[3] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=8
+Xb4_n VOUT_N SW_N[4] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=16
+Xb5_n VOUT_N SW_N[5] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=32
+Xb6_n VOUT_N SW_N[6] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=64
+Xb7_n VOUT_N SW_N[7] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=128
+Xb8_n VOUT_N SW_N[8] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=256
+Xb9_n VOUT_N SW_N[9] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=512
+
+XLSB_dummy_p VOUT_P VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6
+Xbo_p VOUT_P SW_P[0] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6
+Xb1_p VOUT_P SW_P[1] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+Xb2_p VOUT_P SW_P[2] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=4
+Xb3_p VOUT_P SW_P[3] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=8
+Xb4_p VOUT_P SW_P[4] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=16
+Xb5_p VOUT_P SW_P[5] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=32
+Xb6_p VOUT_P SW_P[6] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=64
+Xb7_p VOUT_P SW_P[7] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=128
+Xb8_p VOUT_P SW_P[8] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=256
+Xb9_p VOUT_P SW_P[9] cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=512
+
+Xring_p VSS VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=132
+Xring_n VSS VSS cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=132
+.ends DIFF_CDAC10_QUADCC_FLAT
+.end

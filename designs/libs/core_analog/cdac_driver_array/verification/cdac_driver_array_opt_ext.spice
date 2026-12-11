@@ -1,0 +1,66 @@
+* NGSPICE file created from cdac_driver_array_opt.ext - technology: gf180mcuD
+
+.subckt XM1 a_n212_n324# a_748_n324# a_n372_n324# a_108_n324# a_n532_n324# a_268_n324#
++ a_n756_296# a_n692_n324# a_428_n324# a_n52_n324# a_588_n324# a_n836_n267# w_n922_n454#
+X0 a_n212_n324# a_n756_296# a_n372_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X1 a_n52_n324# a_n756_296# a_n212_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X2 a_n692_n324# a_n756_296# a_n836_n267# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=1.28295p ps=6.88u w=3u l=0.28u
+X3 a_748_n324# a_n756_296# a_588_n324# w_n922_n454# pfet_03v3 ad=1.28295p pd=6.88u as=0.78p ps=3.52u w=3u l=0.28u
+X4 a_588_n324# a_n756_296# a_428_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X5 a_n532_n324# a_n756_296# a_n692_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X6 a_n372_n324# a_n756_296# a_n532_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X7 a_108_n324# a_n756_296# a_n52_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X8 a_428_n324# a_n756_296# a_268_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+X9 a_268_n324# a_n756_296# a_108_n324# w_n922_n454# pfet_03v3 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=0.28u
+.ends
+
+.subckt XM2 a_108_n124# a_n836_n107# a_n532_n124# a_268_n124# a_n692_n124# a_428_n124#
++ a_n52_n124# a_588_n124# a_n212_n124# a_n756_96# a_748_n124# a_n372_n124# VSUBS
+X0 a_n692_n124# a_n756_96# a_n836_n107# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.42895p ps=2.88u w=1u l=0.28u
+X1 a_748_n124# a_n756_96# a_588_n124# VSUBS nfet_03v3 ad=0.42895p pd=2.88u as=0.26p ps=1.52u w=1u l=0.28u
+X2 a_588_n124# a_n756_96# a_428_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X3 a_n532_n124# a_n756_96# a_n692_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X4 a_n372_n124# a_n756_96# a_n532_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X5 a_108_n124# a_n756_96# a_n52_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X6 a_428_n124# a_n756_96# a_268_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X7 a_268_n124# a_n756_96# a_108_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X8 a_n212_n124# a_n756_96# a_n372_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+X9 a_n52_n124# a_n756_96# a_n212_n124# VSUBS nfet_03v3 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.28u
+.ends
+
+.subckt XM3 w_n282_n454# a_n196_n267# a_108_n324# a_n116_296# a_n52_n324#
+X0 a_n52_n324# a_n116_296# a_n196_n267# w_n282_n454# pfet_03v3 ad=0.78p pd=3.52u as=1.28295p ps=6.88u w=3u l=0.28u
+X1 a_108_n324# a_n116_296# a_n52_n324# w_n282_n454# pfet_03v3 ad=1.28295p pd=6.88u as=0.78p ps=3.52u w=3u l=0.28u
+.ends
+
+.subckt XM4 a_28_n224# a_n36_196# a_n116_n187# VSUBS
+X0 a_28_n224# a_n36_196# a_n116_n187# VSUBS nfet_03v3 ad=0.85595p pd=4.88u as=0.85595p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt bp_buffer_medium XM4/VSUBS m1_3323_207# m1_520_n104# w_200_1300#
+XXM1 w_200_1300# w_200_1300# m1_520_n104# w_200_1300# w_200_1300# m1_520_n104# m1_1943_107#
++ m1_520_n104# w_200_1300# m1_520_n104# m1_520_n104# w_200_1300# w_200_1300# XM1
+XXM2 XM4/VSUBS XM4/VSUBS XM4/VSUBS m1_520_n104# m1_520_n104# XM4/VSUBS m1_520_n104#
++ m1_520_n104# XM4/VSUBS m1_1943_107# XM4/VSUBS m1_520_n104# XM4/VSUBS XM2
+XXM3 w_200_1300# w_200_1300# w_200_1300# m1_3323_207# m1_1943_107# XM3
+XXM4 m1_1943_107# m1_3323_207# XM4/VSUBS XM4/VSUBS XM4
+.ends
+
+.subckt cdac_driver_array_opt VDD SW_OUT[9] SW_OUT[8] SW_OUT[7] SW_OUT[6] SW_OUT[5]
++ SW_OUT[4] SW_OUT[3] SW_OUT[2] SW_OUT[1] SW_OUT[0] IN[9] IN[8] IN[7] IN[6] IN[5]
++ IN[4] IN[3] IN[2] IN[1] IN[0] VSS
+Xb9_2 VSS IN[9] SW_OUT[9] VDD bp_buffer_medium
+Xb8_1 VSS IN[8] SW_OUT[8] VDD bp_buffer_medium
+Xb8_0 VSS IN[8] SW_OUT[8] VDD bp_buffer_medium
+Xb0 VSS IN[0] SW_OUT[0] VDD bp_buffer_medium
+Xb1 VSS IN[1] SW_OUT[1] VDD bp_buffer_medium
+Xb2 VSS IN[2] SW_OUT[2] VDD bp_buffer_medium
+Xb3 VSS IN[3] SW_OUT[3] VDD bp_buffer_medium
+Xb4 VSS IN[4] SW_OUT[4] VDD bp_buffer_medium
+Xb5 VSS IN[5] SW_OUT[5] VDD bp_buffer_medium
+Xb6 VSS IN[6] SW_OUT[6] VDD bp_buffer_medium
+Xb7 VSS IN[7] SW_OUT[7] VDD bp_buffer_medium
+Xb9_0 VSS IN[9] SW_OUT[9] VDD bp_buffer_medium
+Xb9_1 VSS IN[9] SW_OUT[9] VDD bp_buffer_medium
+.ends
+

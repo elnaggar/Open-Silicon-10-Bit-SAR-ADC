@@ -1,0 +1,20 @@
+* LVS reference: cdac_driver_array_opt from golden__cdac_driver_array_opt.spice,golden__cdac_driver_array.spice
+.subckt bp_buffer_medium VDD IN OUT VSS
+XM3 net1 IN VDD VDD pfet_03v3 L=0.28u W=6u nf=2
+XM4 net1 IN VSS VSS nfet_03v3 L=0.28u W=2u nf=1
+XM1 OUT net1 VDD VDD pfet_03v3 L=0.28u W=30u nf=10
+XM2 OUT net1 VSS VSS nfet_03v3 L=0.28u W=10u nf=10
+.ends
+
+.subckt cdac_driver_array_opt VDD SW_OUT[9] SW_OUT[8] SW_OUT[7] SW_OUT[6] SW_OUT[5] SW_OUT[4] SW_OUT[3] SW_OUT[2] SW_OUT[1] SW_OUT[0] IN[9] IN[8] IN[7] IN[6] IN[5] IN[4] IN[3] IN[2] IN[1] IN[0] VSS
+xb0 VDD IN[0] SW_OUT[0] VSS bp_buffer_medium m=1
+xb1 VDD IN[1] SW_OUT[1] VSS bp_buffer_medium m=1
+xb2 VDD IN[2] SW_OUT[2] VSS bp_buffer_medium m=1
+xb3 VDD IN[3] SW_OUT[3] VSS bp_buffer_medium m=1
+xb4 VDD IN[4] SW_OUT[4] VSS bp_buffer_medium m=1
+xb5 VDD IN[5] SW_OUT[5] VSS bp_buffer_medium m=1
+xb6 VDD IN[6] SW_OUT[6] VSS bp_buffer_medium m=1
+xb7 VDD IN[7] SW_OUT[7] VSS bp_buffer_medium m=1
+xb8 VDD IN[8] SW_OUT[8] VSS bp_buffer_medium m=2
+xb9 VDD IN[9] SW_OUT[9] VSS bp_buffer_medium m=3
+.ends

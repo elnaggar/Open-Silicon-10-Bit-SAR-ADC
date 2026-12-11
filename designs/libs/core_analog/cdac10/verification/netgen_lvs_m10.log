@@ -1,0 +1,59 @@
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0_m4m5_noshield are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0_m4m5_noshield       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0_m4m5_noshield are equivalent.
+
+Class DIFF_CDAC10_QUADCC_GF180_TOP (0):  Merged 2289 parallel devices.
+Class DIFF_CDAC10_QUADCC_FLAT (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: DIFF_CDAC10_QUADCC_GF180_TOP    |Circuit 2: DIFF_CDAC10_QUADCC_FLAT         
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (2312->23)       |cap_mim_2f0_m4m5_noshield (2312->23)       
+Number of devices: 23                      |Number of devices: 23                      
+Number of nets: 23                         |Number of nets: 23                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DIFF_CDAC10_QUADCC_GF180_TOP    |Circuit 2: DIFF_CDAC10_QUADCC_FLAT         
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+SW_N[0]                                    |SW_N[0]                                    
+SW_P[0]                                    |SW_P[0]                                    
+SW_N[1]                                    |SW_N[1]                                    
+SW_P[1]                                    |SW_P[1]                                    
+SW_N[2]                                    |SW_N[2]                                    
+SW_P[2]                                    |SW_P[2]                                    
+SW_N[3]                                    |SW_N[3]                                    
+SW_P[3]                                    |SW_P[3]                                    
+SW_N[4]                                    |SW_N[4]                                    
+SW_P[4]                                    |SW_P[4]                                    
+SW_N[5]                                    |SW_N[5]                                    
+SW_P[5]                                    |SW_P[5]                                    
+SW_N[6]                                    |SW_N[6]                                    
+SW_P[6]                                    |SW_P[6]                                    
+SW_N[7]                                    |SW_N[7]                                    
+SW_P[7]                                    |SW_P[7]                                    
+SW_N[8]                                    |SW_N[8]                                    
+SW_P[8]                                    |SW_P[8]                                    
+SW_N[9]                                    |SW_N[9]                                    
+SW_P[9]                                    |SW_P[9]                                    
+VOUT_N                                     |VOUT_N                                     
+VOUT_P                                     |VOUT_P                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DIFF_CDAC10_QUADCC_GF180_TOP and DIFF_CDAC10_QUADCC_FLAT are equivalent.
+
+Final result: Circuits match uniquely.
+.
