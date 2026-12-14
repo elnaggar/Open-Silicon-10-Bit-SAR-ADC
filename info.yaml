@@ -1,63 +1,70 @@
-# ----- ------ ----- ----- ------ ----- ----- ------ -----
-# Chipathon 2026: Project configuration
-# LICENSE: Apache License Version 2.0
-# http://www.apache.org/licenses/
-# ----- ------ ----- ----- ------ ----- ----- ------ -----
-# data will be pulled from main branch of the repo.
-# please be sure that the main branch contains the data you want to submit.
-# This file will be updated with more information later
-# ======================================================
-# Project metadata (used for documentation / review)
-# ======================================================
+# Chipathon 2026 project metadata. Keep this file at the repository root.
+# Based on upstream commit 9e45ba2648e5610daedebcf3040a7fbf229115bf.
+# The pin names below match the delivered sar_adc_top GDS and LVS reference.
+# Readiness flags offer the delivered data for DEF generation and integration
+# checks; they do not certify completed pad integration or final tapeout approval.
 project:
   title: "10 bit SAR ADC"
   team: "Open Silicon"
   discord: "Gulu"
-  description: "A 10-bit SAR ADC targeting 500 kS/s to 1 MS/s operation at 3.3 V, integrating a bootstrapped switch, C-DAC, comparator, SAR logic, and top-level I/O"
-  lvs_config: "./designs/libs/lvs_config.json"
+  description: "A 10-bit differential SAR ADC in GF180MCU-D at 3.3 V, integrating a bootstrapped switch, binary C-DAC, comparator, and SAR control logic."
+  lvs_config: "designs/libs/lvs_config.json"
+  # Data available for DEF generation with the respective official pad frame.
   gf_def_ready: true
   ws_def_ready: true
-  drc_ready: false # on block level, top level is pending
-  lvs_ready: false # on block level, top level is pending
-# ======================================================
-# I/O pin configuration
-# ======================================================
+  # Top-level GDS and reference netlist available for integration checks.
+  # Uploaded top-level DRC: 0 violations; independent local LVS: unique match.
+  drc_ready: true
+  lvs_ready: true
+  # Required dependency: upload the completed, authorized form at this path.
+  # The partially filled local review form is not a completed certification.
+  export_control: "documents/Export_Control_GF_Rev8.2.docx"
+
+# Physical pad order remains subject to the integration team's approval.
+# Requested order: DVDD, digital signals, shared AVSS, analog signals, AVDD.
+# AVSS is the shared analog/digital ground in the delivered top-level netlist.
+# There is no separate DVSS or external VCM port in this GDS.
+# The ADC signals use the actual core port names, not invented pad-control ports.
+# Follow the official fixed-direction pad examples in the integration layer:
+# CLK/START/RST_N are inputs, with pad PU/PD disabled.
+# DOUT[0:9]/EOC/BUSY/DOUT_VALID are outputs. Connect each core output to pad A,
+# enable the output driver, disable the input receiver and PU/PD, and explicitly
+# connect CS/SL/PDRV[1:0] for the selected programmable-drive bidirectional pad.
+# Use the appropriate tie cells and confirm the control mapping with integration.
+# These comments document the required mapping; YAML alone does not implement it
+# or establish that the organizer's generator automatically supplies the ties.
+# Do not copy the different LibreLane workshop pad frame into this GF submission.
+# References:
+# https://github.com/sscs-ose/sscs-chipathon-2026/blob/main/resources/info.yaml
+# https://github.com/sscs-ose/sscs-chipathon-2026/tree/main/resources/Integration#detailed-connection-for-digital-output-pin-configuration
 pins:
-  # ------------------------------------------------------
-  # 1. Digital Power
-  # ------------------------------------------------------
   - name: DVDD
     io_type: power
-  - name: DVSS
-    io_type: ground
-  # ------------------------------------------------------
-  # 2. Digital Signals
-  # ------------------------------------------------------
   - name: CLK
     io_type: input_schmitt
   - name: START
     io_type: input_cmos
-  - name: RESET_N
+  - name: RST_N
     io_type: input_cmos
-  - name: DOUT0
+  - name: "DOUT[0]"
     io_type: bidirectional
-  - name: DOUT1
+  - name: "DOUT[1]"
     io_type: bidirectional
-  - name: DOUT2
+  - name: "DOUT[2]"
     io_type: bidirectional
-  - name: DOUT3
+  - name: "DOUT[3]"
     io_type: bidirectional
-  - name: DOUT4
+  - name: "DOUT[4]"
     io_type: bidirectional
-  - name: DOUT5
+  - name: "DOUT[5]"
     io_type: bidirectional
-  - name: DOUT6
+  - name: "DOUT[6]"
     io_type: bidirectional
-  - name: DOUT7
+  - name: "DOUT[7]"
     io_type: bidirectional
-  - name: DOUT8
+  - name: "DOUT[8]"
     io_type: bidirectional
-  - name: DOUT9
+  - name: "DOUT[9]"
     io_type: bidirectional
   - name: EOC
     io_type: bidirectional
@@ -65,22 +72,13 @@ pins:
     io_type: bidirectional
   - name: DOUT_VALID
     io_type: bidirectional
-  # ------------------------------------------------------
-  # 3. Analog Power
-  # ------------------------------------------------------
-  - name: AVDD
-    io_type: power
   - name: AVSS
     io_type: ground
-  # ------------------------------------------------------
-  # 4. Analog Signals
-  # ------------------------------------------------------
-  - name: VINP
+  - name: VIN_P
     io_type: analog
-  - name: VINN
+  - name: VIN_N
     io_type: analog
-  - name: VREFP
+  - name: VREF
     io_type: analog
-  - name: VCM
-    io_type: analog
-  # ------------------------------------------------------
+  - name: AVDD
+    io_type: power
